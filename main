@@ -7,19 +7,19 @@
 body{
   margin:0;
   font-family: Arial, sans-serif;
-  background:#eef2f6;
+  background:#e9eef5;
 }
 
-header{
+.header{
   background:#0f2a44;
   color:white;
   padding:20px;
   text-align:center;
 }
 
-.grid{
+.container{
   display:grid;
-  grid-template-columns:repeat(3,1fr);
+  grid-template-columns:repeat(2,1fr);
   gap:12px;
   padding:15px;
 }
@@ -28,13 +28,13 @@ header{
   background:white;
   padding:12px;
   border-radius:10px;
-  box-shadow:0 2px 6px rgba(0,0,0,0.1);
+  box-shadow:0 2px 6px rgba(0,0,0,0.08);
 }
 
-h2{
+h3{
   margin:0 0 8px 0;
-  font-size:16px;
   color:#0f2a44;
+  font-size:15px;
 }
 
 .small{
@@ -42,17 +42,19 @@ h2{
   line-height:1.4;
 }
 
-.highlight{
-  background:#fff6d6;
-  padding:10px;
-  border-left:4px solid #f4b400;
-  border-radius:5px;
+.tag{
+  display:inline-block;
+  background:#dce9ff;
+  padding:4px 8px;
+  margin:3px;
+  border-radius:6px;
+  font-size:11px;
 }
 
-.table{
+table{
   width:100%;
-  font-size:12px;
   border-collapse:collapse;
+  font-size:12px;
 }
 
 td,th{
@@ -60,21 +62,15 @@ td,th{
   padding:6px;
 }
 
-.full{
-  grid-column:span 3;
-}
-
-.half{
-  grid-column:span 1.5;
-}
-
-.badge{
-  display:inline-block;
-  padding:4px 8px;
-  background:#dce9ff;
-  margin:3px;
+.highlight{
+  background:#fff7d6;
+  border-left:4px solid #f4b400;
+  padding:8px;
   border-radius:6px;
-  font-size:11px;
+}
+
+.full{
+  grid-column:span 2;
 }
 
 </style>
@@ -82,159 +78,92 @@ td,th{
 
 <body>
 
-<header>
-  <h1>FlowPillow Automation</h1>
-  <p>Startup Brand Consultancy Board (Grade 9 Business Studies)</p>
-</header>
+<div class="header">
+<h2>FlowPillow Automation — Brand Consultancy Board</h2>
+<p class="small">Grade 9 Business Studies Project</p>
+</div>
 
-<div class="grid">
+<div class="container">
 
 <!-- PROBLEM -->
 <div class="card">
-<h2>🔴 MAIN PROBLEM</h2>
-<p class="small">Customers don’t understand what FlowPillow does quickly because the brand sounds too technical and uses AI language instead of simple business language.</p>
+<h3>🔴 Main Problem</h3>
+<p class="small">Customers do not understand FlowPillow quickly because it sounds too technical and focuses too much on AI instead of real business problems.</p>
 </div>
 
 <!-- OPPORTUNITY -->
 <div class="card">
-<h2>🟢 OPPORTUNITY</h2>
-<p class="small">Reposition the brand around one idea: <b>save time and stop losing customers</b> instead of talking about AI tools.</p>
+<h3>🟢 Growth Opportunity</h3>
+<p class="small">Make the message simple: help businesses save time and stop losing customers.</p>
 </div>
 
 <!-- MDS -->
-<div class="card">
-<h2>📊 MDS ANALYSIS</h2>
-
-<p class="small"><b>Meaningful:</b> Solves missed messages and admin stress</p>
-<p class="small"><b>Different:</b> Focuses on small businesses (not big tech)</p>
-<p class="small"><b>Salient:</b> Not memorable — too confusing</p>
-
+<div class="card full">
+<h3>📊 MDS Brand Diagnosis</h3>
+<table>
+<tr><th>Area</th><th>What we see</th><th>Meaning</th></tr>
+<tr><td><b>Meaningful</b></td><td>Fixes missed messages and admin work</td><td>Very useful for small businesses</td></tr>
+<tr><td><b>Different</b></td><td>Focus on small businesses, not big companies</td><td>Good idea but not clearly shown</td></tr>
+<tr><td><b>Salient</b></td><td>Too technical and hard to remember</td><td>Needs simpler message</td></tr>
+</table>
+<div class="highlight small"><b>Main insight:</b> The service is useful but not explained in a simple way.</div>
 </div>
 
 <!-- AUDIENCE -->
 <div class="card">
-<h2>🎯 TARGET AUDIENCE</h2>
-
-<div class="badge">Gyms</div>
-<div class="badge">Salons</div>
-<div class="badge">Clinics</div>
-<div class="badge">Tutors</div>
-
-<p class="small">
-<b>Age:</b> 25–45<br>
-<b>Type:</b> Busy small business owners<br>
-<b>Problem:</b> Too much manual admin + missed customers
-</p>
+<h3>🎯 Target Audience</h3>
+<div class="tag">Gyms</div>
+<div class="tag">Salons</div>
+<div class="tag">Clinics</div>
+<div class="tag">Tutors</div>
+<p class="small"><b>Age:</b> 25–45<br><b>Location:</b> UAE<br><b>Type:</b> Busy small business owners</p>
 </div>
 
 <!-- TOOLKIT -->
 <div class="card">
-<h2>🧠 BRAND TOOLKIT</h2>
-
+<h3>🧠 Brand Toolkit</h3>
 <p class="small"><b>Personality:</b> Simple, helpful, reliable</p>
-<p class="small"><b>Tone:</b> Clear, non-technical</p>
-<p class="small"><b>Style:</b> Before/After visuals</p>
-<p class="small"><b>Words:</b> Save time, automate, never miss customers</p>
-
+<p class="small"><b>Tone:</b> Clear and easy</p>
+<p class="small"><b>Style:</b> Before vs After examples</p>
+<p class="small"><b>Words:</b> save time, respond faster, never miss customers</p>
 </div>
 
 <!-- ORGANISATION -->
 <div class="card">
-<h2>🏢 ORGANISATION</h2>
-
-<p class="small"><b>Structure:</b> Donut Model</p>
+<h3>🏢 Organisation</h3>
+<p class="small"><b>Structure:</b> Donut Structure</p>
 <p class="small">Founder in centre → freelancers → clients</p>
-
-<div class="highlight small">
-Problem: Founder is doing too much work alone<br>
-Solution: Assign clear roles (content, tech, clients)
-</div>
-
+<div class="highlight small">Problem: Founder is doing everything alone<br>Solution: Give clear roles to freelancers</div>
 </div>
 
 <!-- LEADERSHIP -->
 <div class="card">
-<h2>👔 LEADERSHIP</h2>
-
-<p class="small">
-<b>Style:</b> Transformational + Directive<br><br>
-Founder must guide vision strongly because the business is still small and needs trust + control.
-</p>
-
+<h3>👔 Leadership</h3>
+<p class="small"><b>Style:</b> Transformational + Directive</p>
+<p class="small">Needed because the business is still small and needs strong direction.</p>
 </div>
 
 <!-- CAMPAIGN -->
 <div class="card full">
-<h2>🚀 1-WEEK CAMPAIGN: “STOP LOSING CUSTOMERS”</h2>
-
-<table class="table">
-<tr>
-<th>Day</th>
-<th>Action</th>
-<th>Purpose</th>
-<th>Evidence</th>
-</tr>
-
-<tr>
-<td>Day 1</td>
-<td>Before vs After messages</td>
-<td>Show problem</td>
-<td>Missed WhatsApp enquiries</td>
-</tr>
-
-<tr>
-<td>Day 2</td>
-<td>Short video: slow replies</td>
-<td>Create urgency</td>
-<td>Customers leave if no reply</td>
-</tr>
-
-<tr>
-<td>Day 3</td>
-<td>Admin tasks breakdown</td>
-<td>Awareness</td>
-<td>Manual workload</td>
-</tr>
-
-<tr>
-<td>Day 4</td>
-<td>Gym case study</td>
-<td>Trust</td>
-<td>Real client example</td>
-</tr>
-
-<tr>
-<td>Day 5</td>
-<td>Automation demo</td>
-<td>Show solution</td>
-<td>Booking reminders</td>
-</tr>
-
-<tr>
-<td>Day 6</td>
-<td>Testimonial post</td>
-<td>Social proof</td>
-<td>Referral clients</td>
-</tr>
-
-<tr>
-<td>Day 7</td>
-<td>Free consultation offer</td>
-<td>Get leads</td>
-<td>Need serious customers</td>
-</tr>
-
+<h3>🚀 One-Week Campaign: STOP LOSING CUSTOMERS</h3>
+<table>
+<tr><th>Day</th><th>Action</th><th>Purpose</th><th>Evidence</th></tr>
+<tr><td>Day 1</td><td>Before vs After messages</td><td>Show problem</td><td>Missed enquiries</td></tr>
+<tr><td>Day 2</td><td>Slow reply video</td><td>Urgency</td><td>Customers leave fast</td></tr>
+<tr><td>Day 3</td><td>Admin tasks list</td><td>Awareness</td><td>Manual workload</td></tr>
+<tr><td>Day 4</td><td>Gym case study</td><td>Trust</td><td>Real example</td></tr>
+<tr><td>Day 5</td><td>Automation demo</td><td>Solution</td><td>Booking reminders</td></tr>
+<tr><td>Day 6</td><td>Testimonial</td><td>Social proof</td><td>Referrals</td></tr>
+<tr><td>Day 7</td><td>Consultation offer</td><td>Leads</td><td>Serious clients</td></tr>
 </table>
 </div>
 
 <!-- CONTENT -->
 <div class="card full">
-<h2>🎥 CONTENT EXAMPLES</h2>
-
-<p class="small">1. Before vs After: missed messages → instant replies</p>
-<p class="small">2. Short video: “You are losing customers right now”</p>
-<p class="small">3. Case study: gym saved time using automation</p>
-
+<h3>🎥 Content Ideas</h3>
+<p class="small">1. Before vs After: missed messages vs instant replies</p>
+<p class="small">2. “You are losing customers right now” short video</p>
+<p class="small">3. Gym case study automation success</p>
 </div>
 
 </div>
